@@ -20,7 +20,7 @@ function Card({ item }: { item: PlacedItem }) {
         <>
             <span
                 className={cn("relative block overflow-hidden rounded-xl", SHAPE_CLASS[item.shape])}
-                style={{ background: `var(--${item.tint})` }}
+                style={{ background: item.contain ? item.contain.bg : `var(--${item.tint})` }}
             >
                 {item.image ? (
                     <Image
@@ -28,7 +28,10 @@ function Card({ item }: { item: PlacedItem }) {
                         alt={`${item.name} screens`}
                         fill
                         sizes="(min-width: 768px) 363px, 100vw"
-                        className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                        className={cn(
+                            item.contain ? "object-contain" : "object-cover",
+                            "transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100",
+                        )}
                     />
                 ) : (
                     <span
