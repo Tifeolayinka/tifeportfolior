@@ -7,7 +7,7 @@ export const SAVY: Project = {
     category: "Dev, Design",
     liveUrl: "https://withsavy.com/",
     liveUrls: [{ label: "Web app", url: "https://withsavy.com/", platform: "web" }],
-    image: "/work/savy/hero.png",
+    image: "/work/savy/hero.jpg",
     description:
         "A website, booking page, shop and payments in one link for Nigerian beauty businesses, with over 50 users. I own the product decisions and built it end to end: the public storefronts, the booking and checkout flow, the Paystack billing and the business dashboard.",
     showcaseDescription: "Booking and payments for beauty businesses, with over 50 users.",
@@ -49,14 +49,14 @@ export const SAVY: Project = {
     result: {
         title: "Live with over 50 users",
         content: [
-            "Savy is live at withsavy.com with over 50 users. Real businesses run their websites on it, including Otaiku Natural Therapy, Hair by Oma and Glam by Tife. It started as BeautiOS for nail technicians, became Savy 8 days after the first commit, and now also serves hair studios, barbers, wellness and retail.",
+            "Savy is live at withsavy.com with over 50 users. Real businesses run their websites on it, including Otaiku Natural Therapy and Hair by Oma. It started as BeautiOS for nail technicians, became Savy 8 days after the first commit, and now also serves hair studios, barbers, wellness and retail.",
             "The first 13 milestones, from sign-up to subscriptions, were in the repo within 3 days of the first commit on 27 June 2026. By 16 September the web app had 216 commits, 27 database tables and 3 plans: Free, Starter at ₦10,000 a month and Pro at ₦15,000 a month.",
         ].join("\n\n"),
     },
     mockups: [
-        { url: "/work/savy/storefront.png", name: "A business website on Savy" },
-        { url: "/work/savy/checkout.png", name: "Booking checkout with the summary in view" },
-        { url: "/work/savy/dashboard.png", name: "Owner dashboard" },
-        { url: "/work/savy/pricing.png", name: "Pricing with capped fees" },
+        { url: "/work/savy/storefront.jpg", name: "A business website on Savy" },
+        { url: "/work/savy/checkout.jpg", name: "Booking checkout with the summary in view" },
+        { url: "/work/savy/dashboard.jpg", name: "Owner dashboard" },
+        { url: "/work/savy/pricing.jpg", name: "Pricing with capped fees" },
     ],
 };

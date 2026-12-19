@@ -76,9 +76,9 @@ These portfolio figures are older. The case study uses the live site figures bel
 ## From .agent/changelog.md and .agent/backlog.md (what shipped and who asked)
 
 - Each changelog line records the date, the change, who asked, the commit and whether it was verified live.
-- 2026-10-09: @toluwalase_xo on X: "it's going back anytime I leave and it's making me start again" (progress lost in X's in-app browser). Fixed the same day with a warning, persistent storage and a "Played before? Log in to continue" prompt.
+- 2026-10-09: a player on X: "it's going back anytime I leave and it's making me start again" (progress lost in X's in-app browser). Fixed the same day with a warning, persistent storage and a "Played before? Log in to continue" prompt.
 - 2026-10-09: getting caught for crime no longer wipes a save (fine and suspension instead), after 2 players complained in chat. A Rants post, "Dem expel me 8 times", led to removing the last save-wipe paths.
-- 2026-10-09: admission crashed for Medicine and Nursing applicants (@Jesuonyem: "why can't I choose medicine"); fixed the same day.
+- 2026-10-09: admission crashed for Medicine and Nursing applicants (a player: "why can't I choose medicine"); fixed the same day.
 - 2026-10-09: the treasury hit ₦0 ("jobs paid ~nothing, new students started broke"); one-time ₦50M top-up.
 - 2026-10-09: an onboarding checklist ("What to do first", 6 steps) after chat lines like "I no understand this game".
 - 2026-10-09 to 2026-10-10: multi-campus foundation, then Yaba Tech, FUNAAB, UNILAG and OAU built hidden behind `?preview=1`; travel between schools from a motor park at each campus. Several builder entries end "not deployed" because the tree had other uncommitted work, and 2 production deploys were "denied by the permission classifier".

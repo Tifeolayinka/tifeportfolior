@@ -9,7 +9,7 @@ export const ROUTINE: Project = {
     liveUrls: [
         { label: "Website", url: "https://routine.tifeolayinka.com", platform: "web" },
     ],
-    image: "/work/routine/hero.png",
+    image: "/work/routine/hero.jpg",
     description:
         "A free Mac app whose reminders stay on screen until I act, built and launched in one weekend.",
     showcaseDescription:
@@ -58,10 +58,10 @@ export const ROUTINE: Project = {
         { label: "First-day downloads", value: "11" },
     ],
     mockups: [
-        { url: "/work/routine/card.png", name: "Reminder card" },
-        { url: "/work/routine/work-log.png", name: "Work log" },
-        { url: "/work/routine/lock-sequence.png", name: "Check-in and break lock" },
-        { url: "/work/routine/player-lyrics-w.png", name: "Lyrics player" },
-        { url: "/work/routine/landing-page.png", name: "Landing page" },
+        { url: "/work/routine/card.jpg", name: "Reminder card" },
+        { url: "/work/routine/work-log.jpg", name: "Work log" },
+        { url: "/work/routine/lock-sequence.jpg", name: "Check-in and break lock" },
+        { url: "/work/routine/player-lyrics-w.jpg", name: "Lyrics player" },
+        { url: "/work/routine/landing-page.jpg", name: "Landing page" },
     ],
 };

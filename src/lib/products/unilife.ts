@@ -9,7 +9,7 @@ export const UNILIFE: Project = {
     liveUrls: [
         { label: "Play UniLife", url: "https://unilife.tifeolayinka.com/", platform: "web" },
     ],
-    image: "/work/unilife/hero.png",
+    image: "/work/unilife/hero.jpg",
     description:
         "A browser life-sim of Nigerian university life, with 4.8k players across 6 real campuses. You get admitted, share a hostel room with real players, sit exams on a shared weekly calendar and earn naira from one server-run central bank. I build and run it solo, with a team of AI agents I set up and supervise.",
     showcaseDescription:
@@ -50,8 +50,8 @@ export const UNILIFE: Project = {
             "As of 19 December 2026, UniLife has 18k views, 4.8k players and ₦703M of in-game money in circulation. On 9 October 2026 it was one campus with 2,708 views and 1,556 players. It now covers FUTA, UNILAG, OAU, Yaba Tech, FUNAAB and KWASU on one site, with travel between them.\n\nIn the 7 days from 10 to 16 October I shipped 115 commits: card and board games against real players with staked naira, weekly class rep votes and campus contests, rooms and apartments you furnish, voice calls between friends, a sixth campus and new characters. Players report problems in campus chat or on X, and the fix often ships the same day, as it did for lost progress in X's in-app browser and for the Medicine admission crash.",
     },
     mockups: [
-        { url: "/work/unilife/start-phone.png", name: "The start screen on a phone" },
-        { url: "/work/unilife/school-picker.png", name: "Picking a school at admission" },
-        { url: "/work/unilife/campus.png", name: "The 3D campus, explored without an account" },
+        { url: "/work/unilife/start-phone.jpg", name: "The start screen on a phone" },
+        { url: "/work/unilife/school-picker.jpg", name: "Picking a school at admission" },
+        { url: "/work/unilife/campus.jpg", name: "The 3D campus, explored without an account" },
     ],
 };
