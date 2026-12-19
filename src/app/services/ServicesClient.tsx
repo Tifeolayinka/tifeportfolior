@@ -113,7 +113,7 @@ function ServiceRow({ row, index, open, onToggle }: { row: (typeof ROWS)[number]
                             exit={{ opacity: 0, height: reduce ? "auto" : 0, transition: EXIT }}
                             className="overflow-hidden"
                         >
-                            <div className="flex flex-col justify-between gap-6 pt-6 md:flex-row">
+                            <div className="flex flex-col justify-between gap-6 pt-6 lg:flex-row">
                                 <div className="flex max-w-[520px] flex-col gap-6">
                                     <p className="text-[17px] font-medium leading-[1.5] md:text-lg">{row.body}</p>
                                     <ul className="flex flex-wrap gap-2">
@@ -127,7 +127,7 @@ function ServiceRow({ row, index, open, onToggle }: { row: (typeof ROWS)[number]
                                         See the {p.title} case study <HugeiconsIcon icon={ArrowUpRight01Icon} size={16} strokeWidth={1.5} />
                                     </Link>
                                 </div>
-                                <div className="relative aspect-[462/289] w-full shrink-0 overflow-hidden rounded-xl bg-soft md:w-[462px]">
+                                <div className="relative aspect-[462/289] w-full shrink-0 overflow-hidden rounded-xl bg-soft lg:w-[462px]">
                                     <Image src={p.image} alt={`${p.title} screens`} fill sizes="(min-width: 768px) 462px, 100vw" className="object-cover" />
                                 </div>
                             </div>

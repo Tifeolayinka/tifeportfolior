@@ -21,7 +21,7 @@ const NOW = [
 
 function Section({ title, children, className = "" }: { title: string; children: React.ReactNode; className?: string }) {
     return (
-        <Reveal as="section" className={`flex flex-col gap-4 border-t border-line pt-6 md:flex-row md:gap-8 ${className}`}>
+        <Reveal as="section" className={`flex flex-col gap-4 border-t border-line pt-6 lg:flex-row lg:gap-8 ${className}`}>
             <h2 className="w-[276px] shrink-0 text-sm font-medium">{title}</h2>
             <div className="min-w-0 flex-1">{children}</div>
         </Reveal>
@@ -86,11 +86,11 @@ export default function AboutClient() {
                     {JOBS.map((job) => (
                         <li
                             key={job.role + job.company}
-                            className="grid grid-cols-1 gap-x-6 gap-y-1 border-b border-line py-[18px] text-sm font-medium md:grid-cols-[356px_minmax(0,1fr)_auto]"
+                            className="grid grid-cols-1 gap-x-6 gap-y-1 border-b border-line py-[18px] text-sm font-medium lg:grid-cols-[356px_minmax(0,1fr)_auto]"
                         >
                             <span className="truncate">{job.role}</span>
                             <span className="truncate text-sub">{job.company}</span>
-                            <span className="tabular-nums text-muted md:text-right">{job.years}</span>
+                            <span className="tabular-nums text-muted lg:text-right">{job.years}</span>
                         </li>
                     ))}
                 </ul>

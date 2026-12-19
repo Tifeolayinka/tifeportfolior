@@ -58,11 +58,11 @@ export function TopBar() {
     return (
         <header className="sticky top-0 z-40 border-b border-line bg-bg">
             <div className="mx-auto flex h-16 w-full max-w-[1168px] items-center justify-between px-4">
-                <Link href="/" className="text-[15px] font-semibold tracking-[-0.01em] text-ink md:w-[280px]">
+                <Link href="/" className="text-[15px] font-semibold tracking-[-0.01em] text-ink lg:w-[280px]">
                     Tife Olayinka
                 </Link>
 
-                <nav aria-label="Main" className="hidden items-center gap-8 text-sm font-medium md:flex">
+                <nav aria-label="Main" className="hidden items-center gap-8 text-sm font-medium lg:flex">
                     {NAV.map((item) => (
                         <Link
                             key={item.href}
@@ -75,7 +75,7 @@ export function TopBar() {
                     ))}
                 </nav>
 
-                <div className="hidden w-[280px] items-center justify-end gap-3 text-sm font-medium md:flex">
+                <div className="hidden w-[280px] items-center justify-end gap-3 text-sm font-medium lg:flex">
                     <Clock />
                     <ThemeSwitch />
                 </div>
@@ -86,7 +86,7 @@ export function TopBar() {
                     aria-expanded={open}
                     aria-controls="phone-menu"
                     aria-label={open ? "Close menu" : "Open menu"}
-                    className="-mr-2.5 grid h-11 w-11 place-items-center text-ink md:hidden"
+                    className="-mr-2.5 grid h-11 w-11 place-items-center text-ink lg:hidden"
                 >
                     <HugeiconsIcon icon={open ? Cancel01Icon : Menu01Icon} size={22} strokeWidth={1.5} />
                 </button>
@@ -99,7 +99,7 @@ export function TopBar() {
                         initial={reduce ? { opacity: 0 } : { opacity: 0, y: -8 }}
                         animate={{ opacity: 1, y: 0, transition: SPRING_OPEN }}
                         exit={{ opacity: 0, y: reduce ? 0 : -8, transition: EXIT }}
-                        className="absolute inset-x-0 top-16 border-b border-line bg-bg px-4 pb-6 pt-4 shadow-[0_16px_40px_rgba(0,0,0,0.12)] md:hidden"
+                        className="absolute inset-x-0 top-16 border-b border-line bg-bg px-4 pb-6 pt-4 shadow-[0_16px_40px_rgba(0,0,0,0.12)] lg:hidden"
                     >
                         <nav aria-label="Main" className="flex flex-col">
                             {NAV.map((item) => (

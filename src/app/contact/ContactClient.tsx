@@ -55,8 +55,8 @@ export default function ContactClient() {
 
     return (
         <PageShell>
-            <div className="flex flex-col justify-between gap-12 md:flex-row">
-                <Reveal className="flex max-w-[499px] flex-col pt-12 md:pt-[113px]">
+            <div className="flex flex-col justify-between gap-12 lg:flex-row">
+                <Reveal className="flex max-w-[499px] flex-col pt-12 lg:pt-[113px]">
                     <p className="text-sm font-medium text-muted">Contact</p>
                     <h1 className="mt-[29px] text-[28px] font-medium leading-[1.2] tracking-[-0.03em] text-grey md:text-[38px]">
                         <span className="text-ink">Tell me what you&apos;re building.</span> You&apos;ll leave the call with a clear next step, whether or not we work together.
@@ -91,7 +91,7 @@ export default function ContactClient() {
                     </dl>
                 </Reveal>
 
-                <Reveal className="mb-24 w-full shrink-0 md:mb-[104px] md:mt-[120px] md:w-[568px]">
+                <Reveal className="mb-24 w-full shrink-0 lg:mb-[104px] lg:mt-[120px] lg:w-[568px]">
                     <form noValidate onSubmit={onSubmit} className="flex flex-col gap-5 rounded-[20px] bg-soft p-5 md:p-8">
                         <div className="grid grid-cols-1 gap-x-4 gap-y-5 md:grid-cols-2">
                             <label className="flex flex-col gap-2 text-sm font-medium">
