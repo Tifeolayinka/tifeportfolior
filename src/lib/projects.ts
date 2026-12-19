@@ -1,3 +1,7 @@
+import { UNILIFE } from "./products/unilife";
+import { ROUTINE } from "./products/routine";
+import { SAVY } from "./products/savy";
+
 export interface Project {
     id: string;
     title: string;
@@ -488,5 +492,8 @@ export const PROJECTS: Project[] = [
             { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/y6bz45pv4hg7q9d9vjhf.webp", name: "Resource Library & Article Detail Layout" },
             { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/ghc8latlech8foswn1dc.webp", name: "Mobile App Screen Mockups & Responsiveness" }
         ]
-    }
+    },
+    UNILIFE,
+    ROUTINE,
+    SAVY,
 ];

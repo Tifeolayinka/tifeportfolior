@@ -9,23 +9,25 @@ export interface WorkItem {
     group: Group;
     tint: Tint;
     image?: string;
+    /** Mockups made for the grid are shown whole on their own background, not cropped. */
+    contain?: { bg: string };
     href?: string;
     external?: boolean;
 }
 
 const imageOf = (slug: string) => PROJECTS.find((p) => p.slug === slug)?.image;
 
-// The home grid, in reading order. Client work links to its case study; my products link to the live product.
+// The home grid, in reading order. Every item links to its case study.
 // Made-Work from the live site has no case study in this repo yet, so TrailHead takes its place.
 export const WORK: WorkItem[] = [
     { name: "DojoHub", type: "Client, Gym CRM", group: "client", tint: "sage", image: imageOf("dojohub-crm"), href: "/work/dojohub-crm" },
-    { name: "UniLife", type: "My product, Browser game", group: "mine", tint: "peach", href: "https://unilife.tifeolayinka.com/", external: true },
+    { name: "UniLife", type: "My product, Browser game", group: "mine", tint: "sage", image: "/work/unilife/card.jpg", contain: { bg: "#DCE8D6" }, href: "/work/unilife" },
     { name: "Oqool", type: "Client, HR & payroll", group: "client", tint: "butter", image: imageOf("oqool-core-hr"), href: "/work/oqool-core-hr" },
-    { name: "Routine", type: "My product, macOS app", group: "mine", tint: "lilac", href: "https://github.com/Tifeolayinka/routine-downloads", external: true },
+    { name: "Routine", type: "My product, macOS app", group: "mine", tint: "lilac", image: "/work/routine/card-tall.jpg", contain: { bg: "#E7E1F6" }, href: "/work/routine" },
     { name: "BibaFlow", type: "Client, Ops workspace", group: "client", tint: "sage", image: imageOf("bibaflow"), href: "/work/bibaflow" },
     { name: "KudoPage", type: "Reviews platform", group: "client", tint: "peach", image: imageOf("kudopage"), href: "/work/kudopage" },
     { name: "Recrewer", type: "Client, Hiring platform", group: "client", tint: "lilac", image: imageOf("recrewer"), href: "/work/recrewer" },
-    { name: "Savy", type: "My product, Bookings", group: "mine", tint: "butter", href: "https://withsavy.com/", external: true },
+    { name: "Savy", type: "My product, Bookings", group: "mine", tint: "butter", image: "/work/savy/card.jpg", contain: { bg: "#F5ECC2" }, href: "/work/savy" },
     { name: "TrailHead", type: "Client, Retirement planner", group: "client", tint: "peach", image: imageOf("trailhead"), href: "/work/trailhead" },
 ];
 

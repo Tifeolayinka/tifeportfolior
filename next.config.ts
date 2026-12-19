@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // /apps was the old "custom internal applications" page; its work now lives on Services.
+  async redirects() {
+    return [{ source: "/apps", destination: "/", permanent: true }];
+  },
   images: {
     remotePatterns: [
       {
