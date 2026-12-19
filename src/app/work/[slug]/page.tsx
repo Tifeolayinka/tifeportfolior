@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     if (!project) return {};
 
     return {
-        title: `${project.title} Case Study | Tife Olayinka`,
+        title: { absolute: `${project.title} Case Study | Tife Olayinka` },
         description: project.description,
         alternates: {
             canonical: `/work/${project.slug}`,

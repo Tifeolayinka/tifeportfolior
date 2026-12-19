@@ -3,13 +3,44 @@
 
 @variant dark (&:where(.dark, .dark *));
 
-/* Global transition for theme switching */
-*,
-::before,
-::after {
-  transition-property: background-color, border-color, color, fill, stroke;
-  transition-duration: 500ms;
-  transition-timing-function: ease-in-out;
+/* Colour tokens, measured from Underscore (underscore.framer.media). Dark keeps the same roles on pure black. */
+:root {
+  --bg: #ffffff;
+  --ink: #0c0c0c;
+  --grey: #8e8e8e; /* large text only (3:1) */
+  --sub: #5c5c5c;
+  --muted: #737373; /* small grey labels (4.5:1) */
+  --soft: #f4f4f5;
+  --line: #ebebeb;
+  --card: #ffffff;
+  --accent: #e8542b;
+  --sage: #dce8d6;
+  --sage-ink: #4e6449;
+  --lilac: #e7e1f6;
+  --lilac-ink: #5e5283;
+  --peach: #f9dccb;
+  --peach-ink: #874f35;
+  --butter: #f5ecc2;
+  --butter-ink: #6b5e22;
+}
+
+.dark {
+  --bg: #000000;
+  --ink: #f5f5f5;
+  --grey: #7a7a7a;
+  --sub: #b0b0b0;
+  --muted: #a3a3a3;
+  --soft: #141414;
+  --line: #222222;
+  --card: #1c1c1c;
+  --sage: #1e2a1e;
+  --sage-ink: #8fa88a;
+  --lilac: #272236;
+  --lilac-ink: #a59bc4;
+  --peach: #36241b;
+  --peach-ink: #c9967a;
+  --butter: #322c17;
+  --butter-ink: #bfae6e;
 }
 
 @layer base {
@@ -21,7 +52,20 @@
   }
 
   body {
-    @apply antialiased text-zinc-900 bg-zinc-50 dark:bg-black dark:text-zinc-50 transition-colors duration-500 ease-in-out;
+    @apply antialiased bg-bg text-ink;
+  }
+
+  /* 16px fields so iPhones never zoom on focus */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 }
 
@@ -59,5 +103,39 @@
     100% {
       transform: translateX(-50%);
     }
+  }
+}
+/* Entrances run in CSS, so content is visible even before (or without) JavaScript.
+   .rise plays on load; .reveal follows the scroll where the browser supports it, and is simply visible elsewhere. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.rise {
+  animation: rise 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .reveal {
+    animation: none;
   }
 }
