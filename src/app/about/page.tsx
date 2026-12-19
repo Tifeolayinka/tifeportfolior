@@ -2,14 +2,14 @@ import AboutClient from "./AboutClient";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Tife Olayinka | Product Designer & Engineer",
-  description: "Learn about Tife's experience as a Senior Product Engineer and UI/UX Designer, offering MBA-level procurement insight and Bubble development.",
+  title: { absolute: "About Tife Olayinka | Product Engineer" },
+  description: "Founders need products, not prototypes. Tife designs and builds them, and has worked with 50+ founders across the UK, US, Canada, UAE, Australia and Nigeria.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Tife Olayinka | Product Designer & Engineer",
-    description: "Learn about Tife's experience as a Senior Product Engineer and UI/UX Designer, offering MBA-level procurement insight and Bubble development.",
+    title: "About Tife Olayinka | Product Engineer",
+    description: "Founders need products, not prototypes. Tife designs and builds them, and has worked with 50+ founders across the UK, US, Canada, UAE, Australia and Nigeria.",
     url: "https://www.tifeolayinka.com/about",
     siteName: "Tife Olayinka Portfolio",
     locale: "en_US",
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Tife Olayinka | Product Designer & Engineer",
-    description: "Learn about Tife's experience as a Senior Product Engineer and UI/UX Designer, offering MBA-level procurement insight and Bubble development.",
+    title: "About Tife Olayinka | Product Engineer",
+    description: "Founders need products, not prototypes. Tife designs and builds them, and has worked with 50+ founders across the UK, US, Canada, UAE, Australia and Nigeria.",
     images: ["https://www.tifeolayinka.com/opengraph-image.png"],
   },
 };

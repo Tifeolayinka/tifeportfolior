@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
-import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 import Script from "next/script";
 import "./globals.css";
 
@@ -13,7 +12,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.tifeolayinka.com"),
   title: {
-    default: "Tife Olayinka | Product Designer & Engineer",
+    default: "Tife Olayinka | Product Engineer",
     template: "%s | Tife Olayinka",
   },
   description: "Strategy, design, and development from one person who stays through launch. 10+ products shipped for clients across the UK, US, Canada, UAE, Australia, and Nigeria.",
@@ -70,7 +69,7 @@ export default function RootLayout({
     "name": "Tife Olayinka",
     "url": "https://tifeolayinka.com",
     "image": "https://piton-digital.s3.eu-north-1.amazonaws.com/Portfolio+Image.JPG",
-    "jobTitle": "Product Designer & Engineer",
+    "jobTitle": "Product Engineer",
     "worksFor": {
       "@type": "Organization",
       "name": "Shipfast.agency"
@@ -94,7 +93,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.variable} antialiased bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-50`}
+        className={`${inter.variable} font-sans antialiased bg-bg text-ink`}
       >
         <script
           type="application/ld+json"
@@ -107,7 +106,6 @@ export default function RootLayout({
           disableTransitionOnChange={false}
         >
           {children}
-          <WhatsAppWidget />
         </ThemeProvider>
         <Script
           async

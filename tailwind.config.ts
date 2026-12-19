@@ -12,6 +12,15 @@ const config: Config = {
             colors: {
                 background: "var(--background)",
                 foreground: "var(--foreground)",
+                bg: "var(--bg)",
+                ink: "var(--ink)",
+                grey: "var(--grey)",
+                sub: "var(--sub)",
+                muted: "var(--muted)",
+                soft: "var(--soft)",
+                line: "var(--line)",
+                card: "var(--card)",
+                accent: "var(--accent)",
             },
             fontFamily: {
                 sans: ["var(--font-inter)", "sans-serif"],
