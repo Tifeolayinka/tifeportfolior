@@ -1,8 +1,8 @@
 // Links and facts shared by every page. Copy comes from the live tifeolayinka.com.
 
 export const LINKS = {
-    email: "hello@tifeolayinka.com",
-    emailHref: "mailto:hello@tifeolayinka.com",
+    email: "boluolayinka1212@gmail.com",
+    emailHref: "mailto:boluolayinka1212@gmail.com",
     x: "https://x.com/tife_olayinka",
     linkedin: "https://www.linkedin.com/in/tife-olayinka/",
     github: "https://github.com/Tifeolayinka",
