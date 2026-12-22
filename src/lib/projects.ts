@@ -41,7 +41,7 @@ export const PROJECTS: Project[] = [
         id: "01",
         title: "Dojohub CRM",
         category: "Dev",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/Dojohub+main.png?q=80&w=1600&auto=format&fit=crop",
+        image: "/work/dojohub/dojohub-main.jpg",
         slug: "dojohub-crm",
         liveUrl: "https://dojohubcrm.com",
         liveUrls: [
@@ -87,17 +87,17 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Dojohub/543shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Student Information" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Dojohub/638shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Membership Management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Dojohub/586shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Program Management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Dojohub/714shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Dashboard Overview" }
+            { url: "/work/dojohub/543shots-so.jpg", name: "Student Information" },
+            { url: "/work/dojohub/638shots-so.jpg", name: "Membership Management" },
+            { url: "/work/dojohub/586shots-so.jpg", name: "Program Management" },
+            { url: "/work/dojohub/714shots-so.jpg", name: "Dashboard Overview" }
         ]
     },
     {
         id: "02",
         title: "KudoPage",
         category: "Dev, Design",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/242_2x_shots_so.png",
+        image: "/work/kudopage/242-2x-shots-so.jpg",
         slug: "kudopage",
         liveUrl: "https://kudopage.link",
         liveUrls: [
@@ -148,25 +148,25 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/767_2x_shots_so.png", name: "Landing page Hero Section" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/89_2x_shots_so.png", name: "Freelancer Dashboard — Reviews Overview" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/70_2x_shots_so.png", name: "Review request form" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/830_2x_shots_so.png", name: "Review Submission Form" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/226_2x_shots_so.png", name: "Sign up page" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/587_2x_shots_so.png", name: "Sign up (account set up page)" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/687_2x_shots_so.png", name: "Analytics" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/830_2x_shots_so.png", name: "Client Review Submission Form" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/242_2x_shots_so.png", name: "Public Profile Page (/[tifeolayinka])" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/51_2x_shots_so.png", name: "Public Profile Page (pinned review section) (/[tifeolayinka])" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/375_2x_shots_so.png", name: "Embed Widget — Set up page" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/kudopage/463_2x_shots_so.png", name: "Settings Page" }
+            { url: "/work/kudopage/767-2x-shots-so.jpg", name: "Landing page Hero Section" },
+            { url: "/work/kudopage/89-2x-shots-so.jpg", name: "Freelancer Dashboard — Reviews Overview" },
+            { url: "/work/kudopage/70-2x-shots-so.jpg", name: "Review request form" },
+            { url: "/work/kudopage/830-2x-shots-so.jpg", name: "Review Submission Form" },
+            { url: "/work/kudopage/226-2x-shots-so.jpg", name: "Sign up page" },
+            { url: "/work/kudopage/587-2x-shots-so.jpg", name: "Sign up (account set up page)" },
+            { url: "/work/kudopage/687-2x-shots-so.jpg", name: "Analytics" },
+            { url: "/work/kudopage/830-2x-shots-so.jpg", name: "Client Review Submission Form" },
+            { url: "/work/kudopage/242-2x-shots-so.jpg", name: "Public Profile Page (/[tifeolayinka])" },
+            { url: "/work/kudopage/51-2x-shots-so.jpg", name: "Public Profile Page (pinned review section) (/[tifeolayinka])" },
+            { url: "/work/kudopage/375-2x-shots-so.jpg", name: "Embed Widget — Set up page" },
+            { url: "/work/kudopage/463-2x-shots-so.jpg", name: "Settings Page" }
         ]
     },
     {
         id: "03",
         title: "Oqool Core HR",
         category: "Design",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/405shots_so.png?q=80&w=1600&auto=format&fit=crop",
+        image: "/work/oqool/405shots-so.jpg",
         slug: "oqool-core-hr",
         liveUrl: "https://www.oqool.io/",
         description: "Took a company from manual payroll chaos to one-click processing for over 120 employees. Full HR and payroll system designed and shipped in 12 weeks.",
@@ -203,20 +203,20 @@ export const PROJECTS: Project[] = [
             content: "Oqool Core HR replaced manual spreadsheets and email chains with a production-ready system managing over 120 employees. Payroll processing went from a multi-day ordeal to a streamlined, one-click operation. The flexible approval workflows eliminated routing confusion, and UAE labour compliance was built directly into the payroll logic rather than layered on as an afterthought. The company gained confidence in their payroll accuracy and freed their HR team to focus on people, not processes."
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/405shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employer Dashboard" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/269shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employee Directory" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/435shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employee Info Popup" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/768shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "AI Assitant" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/269shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employee Listing" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Hr/249shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Project Details/Tasks Page" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Hr/591shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Leave Workflow" },
+            { url: "/work/oqool/405shots-so.jpg", name: "Employer Dashboard" },
+            { url: "/work/oqool/269shots-so.jpg", name: "Employee Directory" },
+            { url: "/work/oqool/435shots-so.jpg", name: "Employee Info Popup" },
+            { url: "/work/oqool/768shots-so.jpg", name: "AI Assitant" },
+            { url: "/work/oqool/269shots-so.jpg", name: "Employee Listing" },
+            { url: "/work/oqool/249shots-so.jpg", name: "Project Details/Tasks Page" },
+            { url: "/work/oqool/591shots-so.jpg", name: "Leave Workflow" },
         ]
     },
     {
         id: "04",
         title: "Recrewer",
         category: "Dev",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/762shots_so.png?q=80&w=1600&auto=format&fit=crop",
+        image: "/work/recrewer/762shots-so.jpg",
         slug: "recrewer",
         liveUrl: "#",
         description: "Built so founders stop making offers based on gut feel. Structured interviews, clear pipelines, real candidate data. \"Tife brings clarity before code.\" Gursimran T., Founder",
@@ -259,22 +259,22 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/115shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Talent Discovery & Matching" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/761shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Job Board" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/551shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employee Info Popup" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/551shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Job Details & Management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/541shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Offer Creation Modal" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/443shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Interview Scheduling" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/762shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Employer Dashboard" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/246shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Interview Management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Recrewer/383shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Interview Rescheduling" }
+            { url: "/work/recrewer/115shots-so.jpg", name: "Talent Discovery & Matching" },
+            { url: "/work/recrewer/761shots-so.jpg", name: "Job Board" },
+            { url: "/work/recrewer/551shots-so.jpg", name: "Employee Info Popup" },
+            { url: "/work/recrewer/551shots-so.jpg", name: "Job Details & Management" },
+            { url: "/work/recrewer/541shots-so-1.jpg", name: "Offer Creation Modal" },
+            { url: "/work/recrewer/443shots-so-1.jpg", name: "Interview Scheduling" },
+            { url: "/work/recrewer/762shots-so.jpg", name: "Employer Dashboard" },
+            { url: "/work/recrewer/246shots-so.jpg", name: "Interview Management" },
+            { url: "/work/recrewer/383shots-so.jpg", name: "Interview Rescheduling" }
         ]
     },
     {
         id: "05",
         title: "DemmyPay",
         category: "Design",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/417shots_so.png?q=80&w=1600&auto=format&fit=crop",
+        image: "/work/demmypay/417shots-so.jpg",
         slug: "demmypay",
         liveUrl: "https://demmypay.com/",
         description: "A payments platform that processes airtime and data for Nigerian businesses.",
@@ -315,18 +315,18 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/417shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Business & Vendor Dashboard" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/424shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "API Documentation" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/646shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Transaction History" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/497shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Beneficiaries management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/735shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Export Transactions" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/645shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Settings" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/952shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Transaction History" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/161shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Pin Setup" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/258shots_so+(1).png?q=80&w=1600&auto=format&fit=crop", name: "Beneficiaries Selection" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/532shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Share 'n' Sell Data Sharing" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/397shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Bulk Contact Addition" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Demmypay/261shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Manual Contact Addition" }
+            { url: "/work/demmypay/417shots-so.jpg", name: "Business & Vendor Dashboard" },
+            { url: "/work/demmypay/424shots-so.jpg", name: "API Documentation" },
+            { url: "/work/demmypay/646shots-so.jpg", name: "Transaction History" },
+            { url: "/work/demmypay/497shots-so.jpg", name: "Beneficiaries management" },
+            { url: "/work/demmypay/735shots-so-1.jpg", name: "Export Transactions" },
+            { url: "/work/demmypay/645shots-so.jpg", name: "Settings" },
+            { url: "/work/demmypay/952shots-so-1.jpg", name: "Transaction History" },
+            { url: "/work/demmypay/161shots-so-1.jpg", name: "Pin Setup" },
+            { url: "/work/demmypay/258shots-so-1.jpg", name: "Beneficiaries Selection" },
+            { url: "/work/demmypay/532shots-so.jpg", name: "Share 'n' Sell Data Sharing" },
+            { url: "/work/demmypay/397shots-so.jpg", name: "Bulk Contact Addition" },
+            { url: "/work/demmypay/261shots-so.jpg", name: "Manual Contact Addition" }
 
         ]
     },
@@ -335,7 +335,7 @@ export const PROJECTS: Project[] = [
         id: "06",
         title: "BibaFlow",
         category: "Dev",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/ChatGPT+Image+Jun+26%2C+2026%2C+10_53_29+PM.png",
+        image: "/work/bibaflow/chatgpt-image-jun-26-2026-10-53-29-pm.jpg",
         slug: "bibaflow",
         liveUrl: "https://bibaflow.io",
         description: "Replaced a tangle of spreadsheets, chat apps, and SaaS tools with one operational workspace — built around how the team actually works, with a subscription layer ready to scale into a commercial product.",
@@ -381,21 +381,21 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/ChatGPT+Image+Jun+26%2C+2026%2C+10_53_29+PM.png", name: "App Overview" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/957shots_so.png", name: "Dashboard" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/533shots_so+(1).png", name: "Performance Report Tab" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/798shots_so.png", name: "Event Management / Calendar" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/41shots_so.png", name: "Budget & Resources" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/89shots_so.png", name: "Focus Sessions & Time Tracking" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/562shots_so.png", name: "Task Management" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Bibaflow/578shots_so+(1).png", name: "Project Management Timeline" },
+            { url: "/work/bibaflow/chatgpt-image-jun-26-2026-10-53-29-pm.jpg", name: "App Overview" },
+            { url: "/work/bibaflow/957shots-so.jpg", name: "Dashboard" },
+            { url: "/work/bibaflow/533shots-so-1.jpg", name: "Performance Report Tab" },
+            { url: "/work/bibaflow/798shots-so.jpg", name: "Event Management / Calendar" },
+            { url: "/work/bibaflow/41shots-so.jpg", name: "Budget & Resources" },
+            { url: "/work/bibaflow/89shots-so.jpg", name: "Focus Sessions & Time Tracking" },
+            { url: "/work/bibaflow/562shots-so.jpg", name: "Task Management" },
+            { url: "/work/bibaflow/578shots-so-1.jpg", name: "Project Management Timeline" },
         ]
     },
     {
         id: "07",
         title: "TrailHead",
         category: "Dev",
-        image: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/Main+image.png",
+        image: "/work/trailhead/main-image.jpg",
         slug: "trailhead",
         liveUrl: "#",
         description: "Turns abstract pension numbers into a visual journey that people actually come back to check. Designed and built from scratch in 2 weeks.",
@@ -437,18 +437,18 @@ export const PROJECTS: Project[] = [
             }
         },
         mockups: [
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/742shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Dashboard" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/21shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Dashboard, Checkpoint & Pace with Pack" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/231shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Pace vs Pack" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/149shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Trail Checkpoint" },
-            { url: "https://piton-digital.s3.eu-north-1.amazonaws.com/Trailhead/536shots_so.png?q=80&w=1600&auto=format&fit=crop", name: "Settings -> Email Change Process" }
+            { url: "/work/trailhead/742shots-so.jpg", name: "Dashboard" },
+            { url: "/work/trailhead/21shots-so.jpg", name: "Dashboard, Checkpoint & Pace with Pack" },
+            { url: "/work/trailhead/231shots-so.jpg", name: "Pace vs Pack" },
+            { url: "/work/trailhead/149shots-so.jpg", name: "Trail Checkpoint" },
+            { url: "/work/trailhead/536shots-so.jpg", name: "Settings -> Email Change Process" }
         ]
     },
     {
         id: "08",
         title: "No-Code Alliance",
         category: "Design",
-        image: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/xezhxyablz4heeqckth5.webp",
+        image: "/work/no-code-alliance/xezhxyablz4heeqckth5.jpg",
         slug: "no-code-alliance",
         liveUrl: "https://nocodealliance.org/",
         liveUrls: [
@@ -487,10 +487,10 @@ export const PROJECTS: Project[] = [
             content: "The final No-Code Alliance website UI features: Modern, engaging UI design tailored for no-code professionals; Intuitive layout & seamless navigation for a frictionless user experience; Strategic content hierarchy to highlight key resources and community initiatives; Responsive design ensuring accessibility across all devices."
         },
         mockups: [
-            { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/xezhxyablz4heeqckth5.webp", name: "Landing Page Hero & Core Content Section" },
-            { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/n0raauxxi1ekjfi7mgyr.webp", name: "Community Directory & Engagement View" },
-            { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/y6bz45pv4hg7q9d9vjhf.webp", name: "Resource Library & Article Detail Layout" },
-            { url: "https://media.contra.com/image/upload/fl_progressive/q_auto:best/ghc8latlech8foswn1dc.webp", name: "Mobile App Screen Mockups & Responsiveness" }
+            { url: "/work/no-code-alliance/xezhxyablz4heeqckth5.jpg", name: "Landing Page Hero & Core Content Section" },
+            { url: "/work/no-code-alliance/n0raauxxi1ekjfi7mgyr.jpg", name: "Community Directory & Engagement View" },
+            { url: "/work/no-code-alliance/y6bz45pv4hg7q9d9vjhf.jpg", name: "Resource Library & Article Detail Layout" },
+            { url: "/work/no-code-alliance/ghc8latlech8foswn1dc.jpg", name: "Mobile App Screen Mockups & Responsiveness" }
         ]
     },
     UNILIFE,
