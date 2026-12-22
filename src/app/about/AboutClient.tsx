@@ -2,6 +2,7 @@ import Image from "next/image";
 import { LINKS } from "@/lib/site";
 import { PageShell } from "@/components/site/PageShell";
 import { Reveal } from "@/components/site/Reveal";
+import { ContributionGraph } from "@/components/site/ContributionGraph";
 
 const JOBS = [
     { role: "Senior product engineer", company: "Shipfast.agency", years: "2024–2026" },
@@ -14,9 +15,8 @@ const JOBS = [
 ];
 
 const NOW = [
-    { label: "Building", text: "UniLife, a browser game with 4.7k players, built with a team of AI agents" },
+    { label: "Building", text: "UniLife, a browser game with 4.8k players, built with a team of AI agents" },
     { label: "Shipping", text: "Routine, a native Mac app for focus blocks, breaks and a work log" },
-    { label: "On GitHub", text: "5,365 contributions in the last year" },
 ];
 
 function Section({ title, children, className = "" }: { title: string; children: React.ReactNode; className?: string }) {
@@ -96,8 +96,12 @@ export default function AboutClient() {
                 </ul>
             </Section>
 
+            <Section title="On GitHub" className="mt-[72px]">
+                <ContributionGraph />
+            </Section>
+
             <Section title="Currently" className="mb-24 mt-[72px] md:mb-[140px]">
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                     {NOW.map((n) => (
                         <div key={n.label} className="flex flex-col gap-2">
                             <span className="text-sm font-medium text-muted">{n.label}</span>
